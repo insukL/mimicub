@@ -1,0 +1,8 @@
+[package]
+name = "app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+core-dsp.workspace = true
+voice-matcher.workspace = true

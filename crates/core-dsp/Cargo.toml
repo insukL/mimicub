@@ -1,0 +1,7 @@
+[package]
+name = "core-dsp"
+version.workspace = true
+edition.workspace = true
+
+# Strict Rule: OS/네트워크/비동기 의존성 없이 순수 Rust로 유지
+[dependencies]

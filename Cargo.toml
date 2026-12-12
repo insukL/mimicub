@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/app",
+    "crates/core-dsp",
+    "crates/voice-matcher",
+]
+
+# 모든 하위 크레이트가 공통으로 물려받을 패키지 메타데이터
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+# 워크스페이스 전역 의존성 관리 (내부 크레이트 및 향후 추가할 외부 크레이트)
+[workspace.dependencies]
+core-dsp = { path = "crates/core-dsp" }
+voice-matcher = { path = "crates/voice-matcher" }
