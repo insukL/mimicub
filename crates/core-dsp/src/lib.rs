@@ -1,14 +1,6 @@
-pub fn add(left: u64, right: u64) -> u64 {
-    left + right
-}
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn it_works() {
-        let result = add(2, 2);
-        assert_eq!(result, 4);
-    }
+pub mod echo;
+pub mod gain;
+/// 이펙트 정보 전달 및 레이턴시를 위한 가변 참조
+pub trait AudioEffect {
+    fn process(&mut self, samples: &mut [f32]);
 }
